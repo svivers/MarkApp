@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace MarkApp.Repositories
 {
-    // since it's a mock imma do it lazy af
+    // супер простой и супер быстро сделанный
     public class MockTransportationAggregateRepository : ITransportationAggregateRepository
     {
         private readonly HashSet<TransportationAggregate> m_topRoots;

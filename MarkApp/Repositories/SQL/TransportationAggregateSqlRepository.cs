@@ -7,8 +7,8 @@ using System.Text;
 using MarkApp.Common.FluentParsing;
 using MarkApp.Common.FluentParsing.Splits;
 
-// я буду этот класс писать вечно
-// я его МО(К/Г)НУЛ - см. MockTransportationAggregateRepository
+// я буду этот класс писать вечно слишком много работы
+// будем использовать простой мок - см. MockTransportationAggregateRepository
 namespace MarkApp.Repositories.SQL
 {
     // id | parent_id
