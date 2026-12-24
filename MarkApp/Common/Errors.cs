@@ -6,6 +6,7 @@
         {
             public static readonly Error SOME_SQL_FUCKING_ERROR_IDK = new Error("");
             public static readonly Error PARSING_ERROR = new Error("");
+            public static readonly Error NOT_FOUNT = new Error("");
         }
 
         public static class Serialization

@@ -78,7 +78,7 @@ namespace MarkApp.Repositories.SQL
             return marks;
         }
 
-        // well....
+        // well.... try reading that!
         // INSERT INTO table_name (gtin, serial, key, value, weight) VALUES(gtin, serial, key, value, weight) ON DUPLICATE KEY UPDATE key='newKey', value='newValue', weight='newWeight'
         public Result<Error> Save(MarkingCode mark)
         {
