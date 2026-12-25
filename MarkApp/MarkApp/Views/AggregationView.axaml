@@ -7,69 +7,114 @@
              x:Class="MarkApp.Views.AggregationView"
              x:DataType="vm:AggregationViewModel">
 
-<Border
-        BorderThickness="1"
-        BorderBrush="Black"
-        Background="#F2F2F2">
-        <StackPanel>
-            <Button
-                HorizontalAlignment="Stretch"
-                HorizontalContentAlignment="Center"
-                VerticalContentAlignment="Center"
-                FontSize="15"
-                FontWeight="Bold"
-                Height="20"
-                Padding="0"
-                Content="Создать"/>
-            <TreeView
-                ItemsSource="{Binding AggregateRoots}"
-                DragDrop.AllowDrop="True">
-                <TreeView.Styles>
-                    <Style Selector="TreeViewItem">
-                        <Setter Property="DragDrop.AllowDrop" Value="True"/>
-                    </Style>
-                </TreeView.Styles>
-                <TreeView.ItemTemplate>
-                    <TreeDataTemplate
-                        ItemsSource="{Binding Children}">
-                        <Grid
-                            ColumnDefinitions="*,50">
-                            <StackPanel
-                                Orientation="Horizontal"
-                                Spacing="15">
-                                <TextBlock Text="{Binding TypeTag}"/>
-                                <TextBlock Text="{Binding AggregateType}"/>
-                                <TextBlock Text="{Binding AggregateId}"/>
-                            </StackPanel>
-                            <StackPanel
-                                Grid.Column="1"
-                                Orientation="Horizontal"
-                                Spacing="5">
-                                <Button
-                                    Padding="0"
-                                    Width="20"
-                                    Height="20"
-                                    FontSize="16"
-                                    FontWeight="Bold"
-                                    CornerRadius="20"
-                                    HorizontalContentAlignment="Center"
-                                    VerticalContentAlignment="Center"
-                                    Content="+"/>
-                                <Button
-                                    Padding="0"
-                                    Width="20"
-                                    Height="20"
-                                    FontSize="12"
-                                    FontWeight="Bold"
-                                    CornerRadius="20"
-                                    HorizontalContentAlignment="Center"
-                                    VerticalContentAlignment="Center"
-                                    Content="X"/>
-                            </StackPanel>
+    <Border>
+        <Grid ColumnDefinitions="*, *">
+            <Border Grid.Column="0">
+                <StackPanel>
+                    <Border Height="30"
+                            Background="#505050">
+                        <TextBlock Foreground="White"
+                                   TextAlignment="Center"
+                                   VerticalAlignment="Center"
+                                   Text="Валидированные агрегаты"/>
+                    </Border>
+                    <TreeView
+                        ItemsSource="{Binding AggregateRoots}"
+                        DragDrop.AllowDrop="True">
+                        <TreeView.Styles>
+                            <Style Selector="TreeViewItem">
+                                <Setter Property="DragDrop.AllowDrop" Value="True"/>
+                            </Style>
+                        </TreeView.Styles>
+                        <TreeView.ItemTemplate>
+                            <TreeDataTemplate
+                                ItemsSource="{Binding Children}">
+                                <Grid ColumnDefinitions="*,50">
+                                    <StackPanel Orientation="Horizontal"
+                                                Spacing="15">
+                                        <TextBlock Text="{Binding TypeTag}"/>
+                                        <TextBlock Text="{Binding AggregateType}"/>
+                                        <TextBlock Text="{Binding AggregateId}"/>
+                                    </StackPanel>
+                                </Grid>
+                            </TreeDataTemplate>
+                        </TreeView.ItemTemplate>
+                    </TreeView>
+                </StackPanel>
+            </Border>
+
+            <Border VerticalAlignment="Stretch" HorizontalAlignment="Right" Background="Black" Width="1"></Border>
+
+            <Grid Grid.Column="1" RowDefinitions="30, 30,*,40">
+                    <Border Height="30" Grid.Row="0"
+                            Background="#505050">
+                        <TextBlock Foreground="White"
+                                   TextAlignment="Center"
+                                   VerticalAlignment="Center"
+                                   Text="Панель управления"/>
+                    </Border>
+
+                    <Border Height="30" Grid.Row="1">
+                        <Grid ColumnDefinitions="*,*">
+                            <Border Grid.Column="0" Background="#505050" Height="10" VerticalAlignment="Top"></Border>
+                            <Border Grid.Column="1" Background="#505050" Height="10" VerticalAlignment="Top"></Border>
+                            <Button Grid.Column="0"  HorizontalAlignment="Stretch" VerticalAlignment="Stretch" HorizontalContentAlignment="Center" Content="Create" Background="#505050" CornerRadius="0,0,10,10" BorderThickness="0"/>
+                            <Button Grid.Column="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" HorizontalContentAlignment="Center" Content="Edit" Background="White" CornerRadius="10, 10, 0, 0" BorderThickness="0" />
                         </Grid>
-                    </TreeDataTemplate>
-                </TreeView.ItemTemplate>
-            </TreeView>
-        </StackPanel>
+                    </Border>
+                    <!--Creation tab-->
+                    <!--
+                    <StackPanel Grid.Row="2">
+                    <Border>
+                        <Border Height="50" HorizontalAlignment="Center">
+                            <StackPanel Orientation="Horizontal" Spacing="20">
+                                <TextBlock VerticalAlignment="Center" Text="Agregation Type: kitu"/>
+                                <ComboBox VerticalAlignment="Center" MinHeight="0" Height="20" Width="80"/>
+                            </StackPanel>
+                        </Border>
+                    </Border>
+
+                    <StackPanel>
+                        <Border Height="40" HorizontalAlignment="Left">
+                            <StackPanel Orientation="Horizontal" Spacing="20">
+                                <Border/>
+                                <TextBlock VerticalAlignment="Center" Text="Identifier: sscc"/>
+                                <ComboBox VerticalAlignment="Center" MinHeight="0" Height="20" Width="80"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Height="40" HorizontalAlignment="Left">
+                            <StackPanel Orientation="Horizontal" Spacing="20">
+                                <Border/>
+                                <TextBlock VerticalAlignment="Center" HorizontalAlignment="Stretch" TextWrapping="Wrap" Text="New Identifier: 91293adfgsd62562456256"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                    </StackPanel>
+                    
+
+                <Border Grid.Row="3">
+                    <Button HorizontalAlignment="Stretch" HorizontalContentAlignment="Center">Create</Button>
+                </Border>
+                -->
+
+                <!--Edit tab-->
+                <Grid Grid.Row="2" ColumnDefinitions="">
+                <StackPanel>
+                    <StackPanel Height="50" Orientation="Horizontal" Spacing="20">
+                                <Border/>
+                                <TextBlock VerticalAlignment="Center" Text="Selected agregate:"/>
+                                <TextBlock VerticalAlignment="Center" Text="3453452364326:"/>
+                            </StackPanel>
+                </StackPanel>
+                </Grid>
+                <Border Grid.Row="3">
+                    <Grid ColumnDefinitions="*,*">
+                        <Button VerticalAlignment="Stretch" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="12" BorderThickness="0" Margin="5">Save</Button>
+                        <Button VerticalAlignment="Stretch" Grid.Column="1" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="12" BorderThickness="0" Margin="5">Razformirovat</Button>
+                        </Grid>
+                </Border>
+                
+            </Grid>
+        </Grid>
     </Border>
 </UserControl>

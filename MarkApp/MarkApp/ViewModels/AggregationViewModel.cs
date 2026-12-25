@@ -12,7 +12,6 @@ namespace MarkApp.ViewModels
     public class AggregationViewModel : ViewModelBase
     {
         [Reactive] public ObservableCollection<AggregationNode>? AggregateRoots { get; private set; }
-
         
         public AggregationViewModel()
         {
@@ -28,7 +27,7 @@ namespace MarkApp.ViewModels
         
             AggregateRoots = new ObservableCollection<AggregationNode>();
             AggregateRoots.Add(new AggregationNode(root));
-        }   
+        }
     }
 
     // todo refactoring
