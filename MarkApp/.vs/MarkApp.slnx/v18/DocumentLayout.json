@@ -3,12 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\ich72\\source\\repos\\MarkApp\\MarkApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B82EFA36-13A1-4191-C7E7-CEE73E284181}|MarkApp\\MarkApp.csproj|c:\\users\\ich72\\source\\repos\\markapp\\markapp\\markapp\\views\\aggregationview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{B82EFA36-13A1-4191-C7E7-CEE73E284181}|MarkApp\\MarkApp.csproj|solutionrelative:markapp\\views\\aggregationview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B82EFA36-13A1-4191-C7E7-CEE73E284181}|MarkApp\\MarkApp.csproj|c:\\users\\ich72\\source\\repos\\markapp\\markapp\\markapp\\viewmodels\\aggregationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B82EFA36-13A1-4191-C7E7-CEE73E284181}|MarkApp\\MarkApp.csproj|solutionrelative:markapp\\viewmodels\\aggregationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B82EFA36-13A1-4191-C7E7-CEE73E284181}|MarkApp\\MarkApp.csproj|c:\\users\\ich72\\source\\repos\\markapp\\markapp\\markapp\\models\\markapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B82EFA36-13A1-4191-C7E7-CEE73E284181}|MarkApp\\MarkApp.csproj|solutionrelative:markapp\\models\\markapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 244,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AggregationViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\ich72\\source\\repos\\MarkApp\\MarkApp\\MarkApp\\ViewModels\\AggregationViewModel.cs",
-              "RelativeDocumentMoniker": "MarkApp\\ViewModels\\AggregationViewModel.cs",
-              "ToolTip": "C:\\Users\\ich72\\source\\repos\\MarkApp\\MarkApp\\MarkApp\\ViewModels\\AggregationViewModel.cs",
-              "RelativeToolTip": "MarkApp\\ViewModels\\AggregationViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T06:20:26.053Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AggregationView.axaml",
-              "DocumentMoniker": "C:\\Users\\ich72\\source\\repos\\MarkApp\\MarkApp\\MarkApp\\Views\\AggregationView.axaml",
-              "RelativeDocumentMoniker": "MarkApp\\Views\\AggregationView.axaml",
-              "ToolTip": "C:\\Users\\ich72\\source\\repos\\MarkApp\\MarkApp\\MarkApp\\Views\\AggregationView.axaml",
-              "RelativeToolTip": "MarkApp\\Views\\AggregationView.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-25T05:53:08.453Z",
+              "Title": "MarkApp.cs",
+              "DocumentMoniker": "C:\\Users\\ich72\\source\\repos\\MarkApp\\MarkApp\\MarkApp\\Models\\MarkApp.cs",
+              "RelativeDocumentMoniker": "MarkApp\\Models\\MarkApp.cs",
+              "ToolTip": "C:\\Users\\ich72\\source\\repos\\MarkApp\\MarkApp\\MarkApp\\Models\\MarkApp.cs",
+              "RelativeToolTip": "MarkApp\\Models\\MarkApp.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwCAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T09:34:36.285Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

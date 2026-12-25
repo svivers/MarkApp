@@ -8,9 +8,9 @@ namespace MarkApp.Models.Aggregates.Transportation
         public const int MAX_LENGTH = 74;
 
         private readonly string m_value;
-        private readonly IdentifierType m_type;
+        private readonly AgregateType m_type;
 
-        public PackageIdentifier(string value, IdentifierType type)
+        public PackageIdentifier(string value, AgregateType type)
         {
             if (value.Length < MIN_LENGTH || value.Length > MAX_LENGTH)
                 throw new ArgumentException($"Length must be in range from {MIN_LENGTH} to {MAX_LENGTH}");
@@ -20,7 +20,7 @@ namespace MarkApp.Models.Aggregates.Transportation
         }
 
         public string Value => m_value;
-        public IdentifierType Type => m_type;
+        public AgregateType Type => m_type;
 
         public static bool operator ==(PackageIdentifier left, PackageIdentifier right) => left.Equals(right);
         public static bool operator !=(PackageIdentifier left, PackageIdentifier right) => !left.Equals(right);

@@ -6,6 +6,7 @@ using MarkApp.Models.Aggregates.Transportation;
 using System.Text;
 using MarkApp.Common.FluentParsing;
 using MarkApp.Common.FluentParsing.Splits;
+using MarkApp.Models.Aggregates;
 
 // я буду этот класс писать вечно слишком много работы
 // будем использовать простой мок - см. MockTransportationAggregateRepository
@@ -83,11 +84,11 @@ namespace MarkApp.Repositories.SQL
 
             switch(id.Type)
             {
-                case IdentifierType.MarkIdentifier:
+                case AgregateType.MarkIdentifier:
                     builder.Append(TYPE_MARK);
                     builder.Append(POSTFIX);
                     break;
-                case IdentifierType.SSCC:
+                case AgregateType.SSCC:
                     builder.Append(TYPE_SSCC);
                     builder.Append(POSTFIX);
                     break;
@@ -103,15 +104,15 @@ namespace MarkApp.Repositories.SQL
             if (!m_parser.TryParse(tableId.AsMemory(), out FieldAccessor<int, char> accessor))
                 return Errors.Repository.PARSING_ERROR;
 
-            IdentifierType type = default;
+            AgregateType type = default;
 
             switch(accessor[0].Value.ToString())
             {
                 case TYPE_MARK:
-                    type = IdentifierType.MarkIdentifier;
+                    type = AgregateType.MarkIdentifier;
                     break;
                 case TYPE_SSCC:
-                    type = IdentifierType.SSCC;
+                    type = AgregateType.SSCC;
                     break;
                 default:
                     return Errors.Repository.PARSING_ERROR;

@@ -15,17 +15,26 @@
         <vm:MainViewModel />
     </Design.DataContext>
 
-    <Border>
-        <Grid RowDefinitions="28, *">
-            <Border Grid.Row="0" Background="#505050">
-                <StackPanel Orientation="Horizontal">
-                    <Button Background="#303030" Foreground="#F1F1F1">Печать КМ</Button>
-                    <Button Background="#303030" Foreground="#F1F1F1">Верификация</Button>
-                    <Button Background="#303030" Foreground="#F1F1F1">Агрегация</Button>
-                </StackPanel>
-            </Border>
-            
-            <ContentControl Grid.Row="1" Content="{Binding CurrentView}"/>
+    <Border Background="Gray">
+        <Grid ColumnDefinitions="*, 400">
+            <Grid Margin="5" RowDefinitions="50, *">
+                <Grid ColumnDefinitions="*, *">
+                    <Border Grid.Column="0" VerticalAlignment="Bottom" HorizontalAlignment="Right" Width="25" Height="25" Background="White"/>
+                    <Border Grid.Column="1" VerticalAlignment="Bottom" HorizontalAlignment="Left" Width="25" Height="25" Background="White"/>
+                    <Button Grid.Column="0" VerticalAlignment="Stretch" HorizontalAlignment="Stretch" VerticalContentAlignment="Center" BorderThickness="0" CornerRadius="10, 0" Background="White" Content="KM"/>
+                    <Button Grid.Column="1" VerticalAlignment="Stretch" HorizontalAlignment="Stretch" VerticalContentAlignment="Center" BorderThickness="0" CornerRadius="0, 10" Background="Gray" Content="Agregates"/>
+                </Grid>
+                <Border Grid.Row="1" Background="White" CornerRadius="0, 10, 10, 10">
+                    
+                </Border>
+            </Grid>
+
+            <Grid Grid.Column="1" Margin="5" RowDefinitions="50, *">
+                <Border Grid.Row="0">
+                    <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Text="Control panel"/>
+                </Border>
+                <Button HorizontalAlignment="Center" VerticalAlignment="Bottom" Grid.Row="1">Start</Button>
+            </Grid>
         </Grid>
     </Border>
 </Window>

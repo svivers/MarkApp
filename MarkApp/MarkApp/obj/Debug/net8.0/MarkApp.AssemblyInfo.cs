@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MarkApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af17ef38d6a35ebe30408b28a66e6a5542a5e670")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f9aff027e781dd0afd9bf0945a268910c103d6fb")]
 [assembly: System.Reflection.AssemblyProductAttribute("MarkApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MarkApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
