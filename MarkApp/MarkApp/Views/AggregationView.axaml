@@ -1,0 +1,75 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:MarkApp.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="MarkApp.Views.AggregationView"
+             x:DataType="vm:AggregationViewModel">
+
+<Border
+        BorderThickness="1"
+        BorderBrush="Black"
+        Background="#F2F2F2">
+        <StackPanel>
+            <Button
+                HorizontalAlignment="Stretch"
+                HorizontalContentAlignment="Center"
+                VerticalContentAlignment="Center"
+                FontSize="15"
+                FontWeight="Bold"
+                Height="20"
+                Padding="0"
+                Content="Создать"/>
+            <TreeView
+                ItemsSource="{Binding AggregateRoots}"
+                DragDrop.AllowDrop="True">
+                <TreeView.Styles>
+                    <Style Selector="TreeViewItem">
+                        <Setter Property="DragDrop.AllowDrop" Value="True"/>
+                    </Style>
+                </TreeView.Styles>
+                <TreeView.ItemTemplate>
+                    <TreeDataTemplate
+                        ItemsSource="{Binding Children}">
+                        <Grid
+                            ColumnDefinitions="*,50">
+                            <StackPanel
+                                Orientation="Horizontal"
+                                Spacing="15">
+                                <TextBlock Text="{Binding TypeTag}"/>
+                                <TextBlock Text="{Binding AggregateType}"/>
+                                <TextBlock Text="{Binding AggregateId}"/>
+                            </StackPanel>
+                            <StackPanel
+                                Grid.Column="1"
+                                Orientation="Horizontal"
+                                Spacing="5">
+                                <Button
+                                    Padding="0"
+                                    Width="20"
+                                    Height="20"
+                                    FontSize="16"
+                                    FontWeight="Bold"
+                                    CornerRadius="20"
+                                    HorizontalContentAlignment="Center"
+                                    VerticalContentAlignment="Center"
+                                    Content="+"/>
+                                <Button
+                                    Padding="0"
+                                    Width="20"
+                                    Height="20"
+                                    FontSize="12"
+                                    FontWeight="Bold"
+                                    CornerRadius="20"
+                                    HorizontalContentAlignment="Center"
+                                    VerticalContentAlignment="Center"
+                                    Content="X"/>
+                            </StackPanel>
+                        </Grid>
+                    </TreeDataTemplate>
+                </TreeView.ItemTemplate>
+            </TreeView>
+        </StackPanel>
+    </Border>
+</UserControl>
